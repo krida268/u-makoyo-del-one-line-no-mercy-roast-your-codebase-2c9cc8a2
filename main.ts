@@ -6,5 +6,4 @@ const roastLine =
 
 const outFolder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outFolder, { recursive: true });
-const targetFile = join(outFolder, "entry.txt");
-writeFileSync(targetFile, roastLine);
+writeFileSync(join(outFolder, "entry.txt"), roastLine);
